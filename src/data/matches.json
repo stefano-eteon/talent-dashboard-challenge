@@ -1,0 +1,222 @@
+[
+  {
+    "id": "m1",
+    "candidate": {
+      "name": "Marco Rossi",
+      "avatar": "MR",
+      "currentRole": "Senior Frontend Developer",
+      "skills": ["React", "TypeScript", "Node.js", "GraphQL", "TailwindCSS"]
+    },
+    "company": {
+      "name": "TechFlow",
+      "logo": "https://ui-avatars.com/api/?name=TechFlow&background=6366f1&color=fff",
+      "sector": "Tech",
+      "location": "Milan, Italy"
+    },
+    "compatibility": {
+      "overall": 95,
+      "cultural": 92,
+      "technical": 98
+    },
+    "status": "new",
+    "matchedAt": "2025-01-28T10:30:00Z"
+  },
+  {
+    "id": "m2",
+    "candidate": {
+      "name": "Elena Kowalski",
+      "avatar": "EK",
+      "currentRole": "Full Stack Engineer",
+      "skills": ["Python", "Django", "PostgreSQL", "AWS", "Docker"]
+    },
+    "company": {
+      "name": "FinanceHub",
+      "logo": "https://ui-avatars.com/api/?name=FinanceHub&background=10b981&color=fff",
+      "sector": "Finance",
+      "location": "London, UK"
+    },
+    "compatibility": {
+      "overall": 87,
+      "cultural": 85,
+      "technical": 89
+    },
+    "status": "contacted",
+    "matchedAt": "2025-01-25T14:15:00Z"
+  },
+  {
+    "id": "m3",
+    "candidate": {
+      "name": "James Chen",
+      "avatar": "JC",
+      "currentRole": "Data Engineer",
+      "skills": ["Python", "Spark", "Airflow", "SQL", "Kafka"]
+    },
+    "company": {
+      "name": "HealthTech Solutions",
+      "logo": "https://ui-avatars.com/api/?name=HealthTech&background=ef4444&color=fff",
+      "sector": "Healthcare",
+      "location": "Boston, USA"
+    },
+    "compatibility": {
+      "overall": 72,
+      "cultural": 80,
+      "technical": 65
+    },
+    "status": "reviewed",
+    "matchedAt": "2025-01-22T09:00:00Z"
+  },
+  {
+    "id": "m4",
+    "candidate": {
+      "name": "Sofia Martinez",
+      "avatar": "SM",
+      "currentRole": "UX Designer",
+      "skills": ["Figma", "User Research", "Prototyping", "Design Systems"]
+    },
+    "company": {
+      "name": "ShopNow",
+      "logo": "https://ui-avatars.com/api/?name=ShopNow&background=f59e0b&color=fff",
+      "sector": "E-commerce",
+      "location": "Barcelona, Spain"
+    },
+    "compatibility": {
+      "overall": 61,
+      "cultural": 75,
+      "technical": 48
+    },
+    "status": "new",
+    "matchedAt": "2025-01-20T16:45:00Z"
+  },
+  {
+    "id": "m5",
+    "candidate": {
+      "name": "Alexander Petrov",
+      "avatar": "AP",
+      "currentRole": "Backend Developer",
+      "skills": ["Go", "Kubernetes", "gRPC", "MongoDB", "Redis"]
+    },
+    "company": {
+      "name": "GameForge",
+      "logo": "https://ui-avatars.com/api/?name=GameForge&background=8b5cf6&color=fff",
+      "sector": "Gaming",
+      "location": "Berlin, Germany"
+    },
+    "compatibility": {
+      "overall": 83,
+      "cultural": 78,
+      "technical": 88
+    },
+    "status": "contacted",
+    "matchedAt": "2025-01-18T11:20:00Z"
+  },
+  {
+    "id": "m6",
+    "candidate": {
+      "name": "Yuki Tanaka",
+      "avatar": "YT",
+      "currentRole": "Mobile Developer",
+      "skills": ["React Native", "Swift", "Kotlin", "Firebase"]
+    },
+    "company": {
+      "name": "TechFlow",
+      "logo": "https://ui-avatars.com/api/?name=TechFlow&background=6366f1&color=fff",
+      "sector": "Tech",
+      "location": "Tokyo, Japan"
+    },
+    "compatibility": {
+      "overall": 38,
+      "cultural": 45,
+      "technical": 32
+    },
+    "status": "reviewed",
+    "matchedAt": "2025-01-15T08:30:00Z"
+  },
+  {
+    "id": "m7",
+    "candidate": {
+      "name": "Laura Schmidt",
+      "avatar": "LS",
+      "currentRole": "DevOps Engineer",
+      "skills": ["Terraform", "AWS", "CI/CD", "Linux", "Python", "Ansible"]
+    },
+    "company": {
+      "name": "CloudScale",
+      "logo": "https://ui-avatars.com/api/?name=CloudScale&background=06b6d4&color=fff",
+      "sector": "Tech",
+      "location": "Amsterdam, Netherlands"
+    },
+    "compatibility": {
+      "overall": 91,
+      "cultural": 88,
+      "technical": 94
+    },
+    "status": "new",
+    "matchedAt": "2025-01-12T13:00:00Z"
+  },
+  {
+    "id": "m8",
+    "candidate": {
+      "name": "David Kim",
+      "avatar": "DK",
+      "currentRole": "Frontend Developer",
+      "skills": ["Vue.js", "JavaScript", "CSS", "Webpack"]
+    },
+    "company": {
+      "name": "MediCare Plus",
+      "logo": "https://ui-avatars.com/api/?name=MediCare&background=ec4899&color=fff",
+      "sector": "Healthcare",
+      "location": "Seoul, South Korea"
+    },
+    "compatibility": {
+      "overall": 54,
+      "cultural": 60,
+      "technical": 49
+    },
+    "status": "new",
+    "matchedAt": "2025-01-10T17:30:00Z"
+  },
+  {
+    "id": "m9",
+    "candidate": {
+      "name": "Anna Johansson",
+      "avatar": "AJ",
+      "currentRole": "Product Designer",
+      "skills": ["UI Design", "Sketch", "InVision", "User Testing", "Accessibility"]
+    },
+    "company": {
+      "name": "FinanceHub",
+      "logo": "https://ui-avatars.com/api/?name=FinanceHub&background=10b981&color=fff",
+      "sector": "Finance",
+      "location": "Stockholm, Sweden"
+    },
+    "compatibility": {
+      "overall": 79,
+      "cultural": 85,
+      "technical": 73
+    },
+    "status": "reviewed",
+    "matchedAt": "2025-01-08T10:00:00Z"
+  },
+  {
+    "id": "m10",
+    "candidate": {
+      "name": "Carlos Silva",
+      "avatar": "CS",
+      "currentRole": "Machine Learning Engineer",
+      "skills": ["Python", "TensorFlow", "PyTorch", "MLOps", "Data Science"]
+    },
+    "company": {
+      "name": "GameForge",
+      "logo": "https://ui-avatars.com/api/?name=GameForge&background=8b5cf6&color=fff",
+      "sector": "Gaming",
+      "location": "Sao Paulo, Brazil"
+    },
+    "compatibility": {
+      "overall": 68,
+      "cultural": 72,
+      "technical": 64
+    },
+    "status": "contacted",
+    "matchedAt": "2025-01-05T15:45:00Z"
+  }
+]
